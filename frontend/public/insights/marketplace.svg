@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#F0FDF4"/>
+  <rect x="48" y="42" width="544" height="276" rx="24" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+  <rect x="112" y="102" width="120" height="156" rx="14" fill="#0D9488"/>
+  <rect x="130" y="124" width="84" height="14" rx="7" fill="#CCFBF1"/>
+  <rect x="130" y="150" width="60" height="10" rx="5" fill="#99F6E4"/>
+  <rect x="260" y="88" width="120" height="170" rx="14" fill="#14B8A6"/>
+  <rect x="278" y="112" width="84" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="278" y="138" width="64" height="10" rx="5" fill="#CCFBF1"/>
+  <rect x="408" y="116" width="120" height="142" rx="14" fill="#0F766E"/>
+  <text x="434" y="198" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="28" font-weight="700">₹450</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#F0FDFA"/>
+  <rect x="48" y="42" width="544" height="276" rx="24" fill="#FFFFFF" stroke="#CCFBF1" stroke-width="2"/>
+  <rect x="88" y="88" width="190" height="84" rx="14" fill="#0D9488"/>
+  <text x="108" y="122" fill="#CCFBF1" font-family="Inter, sans-serif" font-size="14" font-weight="600">MONTHLY BUDGET</text>
+  <text x="108" y="152" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="26" font-weight="700">₹8,500</text>
+  <rect x="304" y="190" width="44" height="90" rx="8" fill="#99F6E4"/>
+  <rect x="366" y="150" width="44" height="130" rx="8" fill="#5EEAD4"/>
+  <rect x="428" y="110" width="44" height="170" rx="8" fill="#14B8A6"/>
+  <rect x="490" y="140" width="44" height="140" rx="8" fill="#0D9488"/>
+  <rect x="88" y="194" width="190" height="20" rx="10" fill="#E2E8F0"/>
+  <rect x="88" y="194" width="130" height="20" rx="10" fill="#14B8A6"/>
+  <rect x="88" y="232" width="190" height="20" rx="10" fill="#E2E8F0"/>
+  <rect x="88" y="232" width="90" height="20" rx="10" fill="#0D9488"/>
+</svg>
