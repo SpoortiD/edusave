@@ -14,8 +14,8 @@ A full-stack student financial education platform built with **React + Vite + Ta
 - **Transactions & Budget Tracker**: Full CRUD for income and expenses in INR (₹) with search, category, type, and date filters.
 - **Scholarship Finder**: Search and filter genuine scholarships (NSP, Karnataka SSP, DST INSPIRE, AICTE Pragati, Tata, Aditya Birla, HDFC, Reliance, Sitaram Jindal) by education level, academic year, course, location, amount, provider type, and status, plus bookmarks and official links.
 - **Student Marketplace**: Buy and sell textbooks, electronics, furniture, notes, and student essentials. Includes buyer/seller payment confirmation, cancellation, refunds, and automatic synchronization to Transactions & Dashboard balances.
-- **Personal Reminders (`Asia/Kolkata`)**: Manage Today's, Upcoming, and Past reminders synced directly with Dashboard Upcoming Deadlines.
-- **Gemini AI Chatbot**: Backend-protected financial education assistant powered by `@google/genai`.
+- **Personal Reminders**: Manage Today's, Upcoming, and Past reminders synced directly with Dashboard Upcoming Deadlines.
+- **Gemini AI Chatbot**: AI-powered financial education assistant using Google's Gemini API (gemini-3.5-flash-lite).
 
 ---
 
@@ -30,7 +30,7 @@ A full-stack student financial education platform built with **React + Vite + Ta
 3. Open `backend\.env` and set:
    - `MONGO_URI` (default `mongodb://127.0.0.1:27017/edusave` for local MongoDB, or your MongoDB Atlas URI)
    - `JWT_SECRET` (any long random string)
-   - `GEMINI_API_KEY` (your Google Gemini API key from Google AI Studio)
+   - `GEMINI_API_KEY` (mention your Google Gemini API key from Google AI Studio)
 
 ### 2. Install Dependencies (only needed once)
 In PowerShell from the `edusave` folder:
@@ -42,7 +42,7 @@ cd ..\frontend; npm install
 ### 3. Start Backend Server (Terminal 1)
 Make sure MongoDB is running, then run:
 ```powershell
-cd "d:\notes\sem 5\mini project\project\edusave\backend"
+cd "d:\notes\project\edusave\backend"
 npm run dev
 ```
 You should see: `MongoDB connected` and `EduSave server running on http://localhost:5000`.
@@ -50,7 +50,7 @@ You should see: `MongoDB connected` and `EduSave server running on http://localh
 ### 4. Start Frontend Server (Terminal 2)
 Open a second PowerShell window and run:
 ```powershell
-cd "d:\notes\sem 5\mini project\project\edusave\frontend"
+cd "d:\notes\project\edusave\frontend"
 npm run dev
 ```
 Open **http://localhost:5173** in your browser.
