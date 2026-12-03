@@ -10,7 +10,7 @@ A full-stack student financial education platform built with **React + Vite + Ta
 
 - **Landing Page & Student Finance Insights**: Public introduction and educational finance articles in INR (₹).
 - **Student Authentication**: JWT-secured registration, login, profile updates, and password changes using bcrypt hashing.
-- **Dashboard (PPT Slide 8 Layout)**: Welcome greeting, Total Income, Total Expenses, Available Balance, Daily Financial Tip with **Refresh Tip**, Month-wise Spending bar chart, and Upcoming Deadlines synced with personal Reminders.
+- **Dashboard**: Welcome greeting, Total Income, Total Expenses, Available Balance, Daily Financial Tip with **Refresh Tip**, Month-wise Spending bar chart, and Upcoming Deadlines synced with personal Reminders.
 - **Transactions & Budget Tracker**: Full CRUD for income and expenses in INR (₹) with search, category, type, and date filters.
 - **Scholarship Finder**: Search and filter genuine scholarships (NSP, Karnataka SSP, DST INSPIRE, AICTE Pragati, Tata, Aditya Birla, HDFC, Reliance, Sitaram Jindal) by education level, academic year, course, location, amount, provider type, and status, plus bookmarks and official links.
 - **Student Marketplace**: Buy and sell textbooks, electronics, furniture, notes, and student essentials. Includes buyer/seller payment confirmation, cancellation, refunds, and automatic synchronization to Transactions & Dashboard balances.
