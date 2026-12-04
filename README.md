@@ -2,7 +2,16 @@
 
 > **Your Money, Your Future, Simplified.**
 
-A full-stack student financial education platform built with **React + Vite + Tailwind CSS**, **Node.js + Express**, **MongoDB + Mongoose**, **JWT + bcrypt**, and **Google Gemini (`@google/genai`)**.
+EduSave is a web-based student financial management application designed to help students manage their money effectively. It allows students to track income and expenses, manage budgets, discover scholarships, set reminders, and explore a student marketplace. It also provides AI-powered financial assistance using Google Gemini.
+
+---
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React, JavaScript, Vite
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, Mongoose
+- **AI Integration:** Google Gemini API
 
 ---
 
@@ -19,38 +28,87 @@ A full-stack student financial education platform built with **React + Vite + Ta
 
 ---
 
-## Beginner Setup Guide (Windows PowerShell)
+## ⚙️ Installation and Setup
 
-### 1. Configure Environment Variables
-1. Open the `backend` folder.
-2. Copy `.env.example` to `.env` (already prepared for local development, or run):
-   ```powershell
-   Copy-Item backend\.env.example backend\.env
+1. Configure the required environment variables in the backend `.env` file (`.env.example`):
    ```
-3. Open `backend\.env` and set:
-   - `MONGO_URI` (default `mongodb://127.0.0.1:27017/edusave` for local MongoDB, or your MongoDB Atlas URI)
-   - `JWT_SECRET` (any long random string)
-   - `GEMINI_API_KEY` (mention your Google Gemini API key from Google AI Studio)
+   PORT=5000
+   MONGO_URI=your_mongodb_connection_string
+   JWT_SECRET=your_secret_key
+   GEMINI_API_KEY=your_gemini_api_key
+   ```
+   Add only the variables required by your backend code.
 
-### 2. Install Dependencies (only needed once)
-In PowerShell from the `edusave` folder:
-```powershell
-cd backend; npm install
-cd ..\frontend; npm install
-```
+2. Install backend dependencies:
+   ```
+   cd backend
+   npm install
+   ```
 
-### 3. Start Backend Server (Terminal 1)
-Make sure MongoDB is running, then run:
-```powershell
-cd "d:\notes\project\edusave\backend"
-npm run dev
-```
-You should see: `MongoDB connected` and `EduSave server running on http://localhost:5000`.
+3. Start the backend server:
+   ```
+   npm run dev
+   ```
 
-### 4. Start Frontend Server (Terminal 2)
-Open a second PowerShell window and run:
-```powershell
-cd "d:\notes\project\edusave\frontend"
-npm run dev
-```
-Open **http://localhost:5173** in your browser.
+4. Open a new terminal, navigate to the frontend folder, install dependencies, and start the application:
+   ```
+   cd frontend
+   npm install
+   npm run dev
+   ```
+   Open the local URL displayed in the terminal.
+
+Domain: FinTech and Education
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# EduSave – Student Financial Management System
+
+## 📌 Project Overview
+
+EduSave is a web-based student financial management application designed to help students manage their money effectively. It allows students to track income and expenses, manage budgets, discover scholarships, set reminders, and explore a student marketplace. It also provides AI-powered financial assistance using Google Gemini.
+
+## ✨ Key Features
+
+- Student registration and login.
+- Dashboard with transaction summaries and monthly spending charts.
+- Income and expense tracking.
+- Daily financial tips for saving and investment awareness.
+- AI-powered financial assistant chatbot.
+- Scholarship search with eligibility and deadline details.
+- Reminders for exams, interviews, and important deadlines.
+- Student marketplace to buy and sell products.
+- Order, sales, and payment status tracking.
+
+
+
+
+
+## 🔮 Future Enhancements
+
+- Real-time financial news and updates.
+- Improved scholarship discovery and filtering.
+- Enhanced financial insights and personalized recommendations.
+- Secure online payments in the marketplace.
+
+**Project Type:** Web-Based Student Financial Management System  
+**Domain:** FinTech and Education
